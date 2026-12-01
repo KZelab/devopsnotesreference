@@ -1,0 +1,4 @@
+# Student identifiers. Never commit these.
+students.csv
+student-settings.csv
+test.csv
